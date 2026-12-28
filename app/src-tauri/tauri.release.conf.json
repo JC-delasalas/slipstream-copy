@@ -1,0 +1,9 @@
+{
+  "bundle": {
+    "resources": {
+      "bundle/slip.exe": "slip.exe",
+      "bundle/THIRD-PARTY-LICENSES.txt": "THIRD-PARTY-LICENSES.txt",
+      "../../LICENSE": "LICENSE.txt"
+    }
+  }
+}
